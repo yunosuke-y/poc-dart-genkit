@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "developing-genkit-dart": {
+      "source": "genkit-ai/skills",
+      "sourceType": "github",
+      "computedHash": "efb996c6300472acebd7a0f0934d7bd3984600a48f821e19ad82fd6d11f7fe9f"
+    }
+  }
+}

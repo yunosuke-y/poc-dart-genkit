@@ -49,5 +49,15 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
+# Environment variables (機密情報)
+.env
+
 # FVM Version Cache
 .fvm/
+
+# Genkit Local Data
+.genkit/
+
+# Local developer UI inputs
+devui-inputs/
+devui-assets/
