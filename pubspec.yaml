@@ -1,5 +1,5 @@
 name: poc_dart_genkit
-description: "Genkit Dart PoC Project"
+description: "Genkit Dart PoC Project - Receipt Analyzer"
 publish_to: "none"
 
 version: 1.0.0+1
@@ -12,13 +12,33 @@ dependencies:
     sdk: flutter
   cupertino_icons: 1.0.8
 
+  # Genkit AI フレームワーク
+  genkit: 0.12.0
+  genkit_google_genai: 0.2.3
+
+  # 型安全なスキーマ定義 (Backend/Frontend 共通)
+  schemantic: 0.1.1
+
+  # Backend HTTP サーバー
+  shelf: 1.4.2
+  shelf_router: 1.1.4
+  genkit_shelf: 0.1.3
+
+  # Frontend HTTP クライアント
+  http: 1.6.0
+  dotenv: 4.2.0
+  html: 0.15.6
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: 6.0.0
 
+  # Schemantic コード生成
+  build_runner: 2.12.2
+
 flutter:
   uses-material-design: true
 
-assets:
-  - assets/
+  assets:
+    - assets/
