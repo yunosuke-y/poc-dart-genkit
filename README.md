@@ -2,6 +2,8 @@
 
 このプロジェクトは、Google の AI フレームワークである **Genkit の Dart版** を利用し、Gemini 3 Flash を用いたレシート画像の解析・構造化の機能を概念実証 (PoC) するアプリケーションである。
 
+解説記事を Zenn: [Genkit for Dart × Flutter × Google Cloud で AI 機能をフル Dart で実装しよう！](https://zenn.dev/nttdata_tech/articles/genkit-dart-poc) で公開している。
+
 ## はじめに
 
 本サンプルアプリの構成は **PoC 向けの最小構成**である。
